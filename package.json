@@ -1,0 +1,22 @@
+{
+  "name": "zk-offchain-governance",
+  "version": "0.1.0",
+  "description": "ZK-backed framework for verifiable and privacy-preserving off-chain governance",
+  "scripts": {
+    "compile:circuits": "cd circuits && ./compile.sh",
+    "test:circuits": "cd circuits && node test.js",
+    "compile:contracts": "cd contracts && forge build",
+    "test:contracts": "cd contracts && forge test",
+    "setup:trusted": "cd circuits && ./trusted-setup.sh"
+  },
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "ffjavascript": "^0.2.63",
+    "snarkjs": "^0.7.6"
+  },
+  "devDependencies": {
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0"
+  }
+}

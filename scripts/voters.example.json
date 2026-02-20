@@ -1,0 +1,14 @@
+[
+  {
+    "didCommitment": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef",
+    "weight": 100
+  },
+  {
+    "didCommitment": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "weight": 150
+  },
+  {
+    "didCommitment": "0x567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234",
+    "weight": 200
+  }
+]
